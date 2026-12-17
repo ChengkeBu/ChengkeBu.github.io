@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chengke Bu · 卜丞科 — Visual &amp; Multimodal Intelligence</title>
+  <title>Chengke Bu · 卜丞科</title>
   <meta name="description" content="Chengke Bu is a Ph.D. student at The University of Hong Kong working on 3D and video understanding, multimodal data engines, and autonomous VLM agents.">
   <meta property="og:title" content="Chengke Bu · 卜丞科">
-  <meta property="og:description" content="Ph.D. student at HKU Visual AI Lab researching the text equivalent of 3D scenes and videos, multimodal data engines, and self-designing VLM agents.">
+  <meta property="og:description" content="Ph.D. student at HKU Visual AI Lab researching 3D and video scene understanding, multimodal data engines, and self-designing VLM agents.">
   <meta property="og:type" content="website">
   <script>
     if (localStorage.getItem('theme') === 'dark') {
@@ -29,10 +29,10 @@
     </a>
 
     <nav aria-label="Primary">
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
       <a href="#education">Education</a>
-      <a href="#updates">Updates</a>
+      <a href="#publications">Publications</a>
+      <a href="#news">News</a>
+      <a href="#honors">Honors</a>
       <button id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
           <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
@@ -66,7 +66,7 @@
           My research explores the <em>text equivalent of visual worlds</em>&mdash;representing 3D scenes and
           dynamic videos in structured natural language with full spatial, temporal, and relational fidelity.
           Around this goal, I work on <strong>3D &amp; video scene understanding</strong>,
-          <strong>grounded multimodal data engines &amp; evaluation</strong>, and
+          <strong>perception-anchored multimodal data engines &amp; fine-grained evaluation</strong>, and
           <strong>self-designing agent workflows</strong> built on open-source vision-language models.
         </p>
 
@@ -110,9 +110,7 @@
       </div>
 
       <div class="hero-portrait">
-        <div class="portrait-stage">
-          <span class="coord tl">[x, y, z, t]</span>
-          <span class="coord br">&rarr; structured text</span>
+        <div class="portrait-frame">
           <div class="portrait-card">
             <img src="photo.jpg" alt="Portrait of Chengke Bu" onerror="this.closest('.hero-portrait').style.display='none'">
           </div>
@@ -124,40 +122,26 @@
       </div>
     </section>
 
-    <!-- Research Pillars -->
-    <section id="research">
+    <!-- Education (Moved up) -->
+    <section id="education">
       <div class="section-head">
-        <h2>Research Focus</h2>
-        <span class="section-tag">01 / Themes</span>
+        <h2>Education</h2>
+        <span class="section-tag">01 / Academic</span>
       </div>
 
-      <div class="pillars">
-        <div class="pillar">
-          <div class="pillar-num">I &middot; Visual-to-Text Equivalence</div>
-          <h3>Holistic 3D &amp; Video Captioning</h3>
-          <p>
-            Moving beyond coarse summaries toward self-contained textual counterparts of 3D scenes and dynamic
-            videos&mdash;grounding every entity's geometry or trajectory alongside evolving attributes, actions,
-            and interactions.
-          </p>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <time>2025 &ndash; Present</time>
+          <h3>The University of Hong Kong</h3>
+          <p class="edu-role">Ph.D. in Computing and Data Science</p>
+          <p class="edu-meta">Visual AI Lab &middot; Advisor: Prof. Kai Han<br>HKU Presidential PhD Scholarship (HKU-PS)</p>
         </div>
 
-        <div class="pillar">
-          <div class="pillar-num">II &middot; Data &amp; Evaluation</div>
-          <h3>Grounded Data Engines &amp; Metrics</h3>
-          <p>
-            Building automated perception-anchored annotation engines that curb VLM hallucinations at scale,
-            paired with entity-aware, multi-dimensional verification metrics for fine-grained visual descriptions.
-          </p>
-        </div>
-
-        <div class="pillar">
-          <div class="pillar-num">III &middot; Autonomous Workflows</div>
-          <h3>Self-Designing VLM Agents</h3>
-          <p>
-            Developing meta-harness frameworks where a single open-source VLM profiles visual inputs, composes
-            modular perception-and-reasoning pipelines, and iteratively repairs failure modes without training.
-          </p>
+        <div class="edu-card">
+          <time>2021 &ndash; 2025</time>
+          <h3>Tsinghua University</h3>
+          <p class="edu-role">B.Eng. in Electronic Engineering</p>
+          <p class="edu-meta">Department of Electronic Engineering<br>GPA: 3.84 / 4.00 (Top 20%)</p>
         </div>
       </div>
     </section>
@@ -202,75 +186,59 @@
       </article>
     </section>
 
-    <!-- Education -->
-    <section id="education">
+    <!-- News (Full-width section for easy future expansion) -->
+    <section id="news">
       <div class="section-head">
-        <h2>Education</h2>
-        <span class="section-tag">03 / Academic</span>
+        <h2>News</h2>
+        <span class="section-tag">03 / Updates</span>
       </div>
 
-      <div class="edu-grid">
-        <div class="edu-card">
-          <time>2025 &ndash; Present</time>
-          <h3>The University of Hong Kong</h3>
-          <p class="edu-role">Ph.D. in Computing and Data Science</p>
-          <p class="edu-meta">Visual AI Lab &middot; Advisor: Prof. Kai Han<br>HKU Presidential PhD Scholarship (HKU-PS)</p>
-        </div>
-
-        <div class="edu-card">
-          <time>2021 &ndash; 2025</time>
-          <h3>Tsinghua University</h3>
-          <p class="edu-role">B.Eng. in Electronic Engineering</p>
-          <p class="edu-meta">Department of Electronic Engineering<br>GPA: 3.84 / 4.00 (Top 20%)</p>
-        </div>
-      </div>
+      <ul class="wide-list">
+        <li>
+          <time>2026.07</time>
+          <div><em>Holo-Captioning: A Comprehensive Textual View of 3D Scenes</em> was accepted to <strong>ECCV 2026</strong>.</div>
+        </li>
+        <li>
+          <time>2025.08</time>
+          <div>Joined the School of Computing and Data Science at <strong>The University of Hong Kong</strong> as a Ph.D. student with the HKU Presidential PhD Scholarship.</div>
+        </li>
+        <li>
+          <time>2025.07</time>
+          <div>Received my Bachelor's degree from the Department of Electronic Engineering, <strong>Tsinghua University</strong>.</div>
+        </li>
+      </ul>
     </section>
 
-    <!-- News & Honors Split -->
-    <section id="updates">
-      <div class="split-grid">
-        <div>
-          <div class="section-head compact">
-            <h2>News</h2>
-            <span class="section-tag">04 / Log</span>
-          </div>
-          <ul class="log-list">
-            <li>
-              <time>2026.07</time>
-              <span><em>Holo-Captioning</em> was accepted to <strong>ECCV 2026</strong>.</span>
-            </li>
-            <li>
-              <time>2025.08</time>
-              <span>Started my Ph.D. at <strong>HKU</strong> with the Presidential PhD Scholarship.</span>
-            </li>
-            <li>
-              <time>2025.07</time>
-              <span>Graduated from the Dept. of Electronic Engineering, <strong>Tsinghua University</strong>.</span>
-            </li>
-          </ul>
-        </div>
-
-        <div>
-          <div class="section-head compact">
-            <h2>Honors &amp; Awards</h2>
-            <span class="section-tag">05 / Recognition</span>
-          </div>
-          <ul class="award-list">
-            <li>
-              <strong>HKU Presidential PhD Scholarship (HKU-PS)</strong>
-              <span>The University of Hong Kong</span>
-            </li>
-            <li>
-              <strong>Comprehensive Excellence Awards (2022, 2023)</strong>
-              <span>Dept. of Electronic Engineering, Tsinghua University</span>
-            </li>
-            <li>
-              <strong>Second Prize, Hardware Design Competition</strong>
-              <span>Tsinghua University</span>
-            </li>
-          </ul>
-        </div>
+    <!-- Honors & Awards (Full-width section for easy future expansion) -->
+    <section id="honors">
+      <div class="section-head">
+        <h2>Honors &amp; Awards</h2>
+        <span class="section-tag">04 / Recognition</span>
       </div>
+
+      <ul class="wide-list awards">
+        <li>
+          <time>2025</time>
+          <div>
+            <strong>HKU Presidential PhD Scholarship (HKU-PS)</strong>
+            <span class="award-org">&mdash; The University of Hong Kong</span>
+          </div>
+        </li>
+        <li>
+          <time>2022, 2023</time>
+          <div>
+            <strong>Comprehensive Excellence Awards</strong>
+            <span class="award-org">&mdash; Department of Electronic Engineering, Tsinghua University</span>
+          </div>
+        </li>
+        <li>
+          <time>Undergraduate</time>
+          <div>
+            <strong>Second Prize, Hardware Design Competition</strong>
+            <span class="award-org">&mdash; Tsinghua University</span>
+          </div>
+        </li>
+      </ul>
     </section>
   </main>
 
